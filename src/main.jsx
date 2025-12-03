@@ -11,23 +11,28 @@ import {
 import Contact from './pages/Contact.jsx';
 import About from './pages/About.jsx';
 import Signup from "./pages/registers/Signup.jsx"
+import Error from './pages/Error.jsx';
 
 const router = createBrowserRouter([
   {
+    path: "*",
+    element: <Error/>
+  },
+  {
     path: "/",
-    element: <App/>,
-    children:[
+    element: <App />,
+    children: [
       {
-        path:"/contact",
-        element:<Contact/>
+        path: "/contact",
+        element: <Contact />
       },
       {
-        path:"/about",
-        element:<About/>
+        path: "/about",
+        element: <About />
       },
       {
-        path:"/signup",
-        element:<Signup/>
+        path: "/signup",
+        element: <Signup />
       }
     ]
   },
